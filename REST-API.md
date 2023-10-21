@@ -2,8 +2,6 @@
 
 ## update
 
-<a id="opIdupdate"></a>
-
 `PUT /report`
 
 *update report*
@@ -60,8 +58,6 @@ This operation does not require authentication
 </aside>
 
 ## create
-
-<a id="opIdcreate"></a>
 
 `POST /report`
 
@@ -120,8 +116,6 @@ This operation does not require authentication
 
 ## read
 
-<a id="opIdread"></a>
-
 `GET /report/{reportId}`
 
 *find report*
@@ -164,8 +158,6 @@ This operation does not require authentication
 
 ## delete
 
-<a id="opIddelete"></a>
-
 `DELETE /report/{reportId}`
 
 *delete report*
@@ -206,8 +198,6 @@ This operation does not require authentication
 </aside>
 
 ## readAllReportsByOwner
-
-<a id="opIdreadAllReportsByOwner"></a>
 
 `GET /report/owner`
 
@@ -270,8 +260,6 @@ This operation does not require authentication
 
 ## readAll
 
-<a id="opIdreadAll"></a>
-
 `GET /pet`
 
 *find all pets*
@@ -325,9 +313,7 @@ Status Code **200**
 This operation does not require authentication
 </aside>
 
-## update_1
-
-<a id="opIdupdate_1"></a>
+## update
 
 `PUT /pet`
 
@@ -386,9 +372,7 @@ This operation does not require authentication
 This operation does not require authentication
 </aside>
 
-## create_1
-
-<a id="opIdcreate_1"></a>
+## create
 
 `POST /pet`
 
@@ -447,9 +431,7 @@ This operation does not require authentication
 This operation does not require authentication
 </aside>
 
-## read_1
-
-<a id="opIdread_1"></a>
+## read
 
 `GET /pet/{petId}`
 
@@ -492,8 +474,6 @@ This operation does not require authentication
 </aside>
 
 ## uploadPetPhoto
-
-<a id="opIduploadPetPhoto"></a>
 
 `POST /pet/{petId}`
 
@@ -545,9 +525,7 @@ file: string
 This operation does not require authentication
 </aside>
 
-## delete_1
-
-<a id="opIddelete_1"></a>
+## delete
 
 `DELETE /pet/{petId}`
 
@@ -591,8 +569,6 @@ This operation does not require authentication
 
 ## getPetPage
 
-<a id="opIdgetPetPage"></a>
-
 `GET /pet/all`
 
 *view five pets*
@@ -634,9 +610,7 @@ This operation does not require authentication
 
 <h1 id="-owners">Owners</h1>
 
-## update_2
-
-<a id="opIdupdate_2"></a>
+## update
 
 `PUT /owner`
 
@@ -680,9 +654,7 @@ This operation does not require authentication
 This operation does not require authentication
 </aside>
 
-## create_2
-
-<a id="opIdcreate_2"></a>
+## create
 
 `POST /owner`
 
@@ -745,9 +717,7 @@ This operation does not require authentication
 This operation does not require authentication
 </aside>
 
-## update_3
-
-<a id="opIdupdate_3"></a>
+## update
 
 `PUT /contact`
 
@@ -796,9 +766,7 @@ This operation does not require authentication
 This operation does not require authentication
 </aside>
 
-## create_3
-
-<a id="opIdcreate_3"></a>
+## create
 
 `POST /contact`
 
@@ -847,9 +815,7 @@ This operation does not require authentication
 This operation does not require authentication
 </aside>
 
-## read_2
-
-<a id="opIdread_2"></a>
+## read
 
 `GET /owner/{ownerId}`
 
@@ -893,9 +859,7 @@ This operation does not require authentication
 This operation does not require authentication
 </aside>
 
-## delete_2
-
-<a id="opIddelete_2"></a>
+## delete
 
 `DELETE /owner/{ownerId}`
 
@@ -939,9 +903,7 @@ This operation does not require authentication
 This operation does not require authentication
 </aside>
 
-## read_3
-
-<a id="opIdread_3"></a>
+## read
 
 `GET /contact/{contactId}`
 
@@ -980,9 +942,7 @@ This operation does not require authentication
 
 <h1 id="-adoption-request-controller">adoption-request-controller</h1>
 
-## readAll_1
-
-<a id="opIdreadAll_1"></a>
+## readAll
 
 `GET /adoptionRequest`
 
@@ -1022,9 +982,7 @@ Status Code **200**
 This operation does not require authentication
 </aside>
 
-## update_4
-
-<a id="opIdupdate_4"></a>
+## update
 
 `PUT /adoptionRequest`
 
@@ -1048,9 +1006,7 @@ This operation does not require authentication
 This operation does not require authentication
 </aside>
 
-## create_4
-
-<a id="opIdcreate_4"></a>
+## create
 
 `POST /adoptionRequest`
 
@@ -1088,9 +1044,7 @@ This operation does not require authentication
 This operation does not require authentication
 </aside>
 
-## read_4
-
-<a id="opIdread_4"></a>
+## read
 
 `GET /adoptionRequest/{id}`
 
@@ -1114,9 +1068,7 @@ This operation does not require authentication
 This operation does not require authentication
 </aside>
 
-## delete_3
-
-<a id="opIddelete_3"></a>
+## delete
 
 `DELETE /adoptionRequest/{id}`
 
