@@ -36,16 +36,15 @@
 
 ```json
 {
+  "reportId": 0,
+  "ownerId": 0,
   "petId": 0,
-  "name": "string",
-  "breed": "string",
-  "weight": 0,
-  "age": 0,
-  "dateOfBirth": "2019-08-24T14:15:22Z",
-  "photo": "string",
-  "filePathPetPhoto": "string",
-  "description": "string",
-  "specialNeeds": "string"
+  "reportPhoto": "string",
+  "pathToFileReportPhoto": "string",
+  "feedingReport": "string",
+  "generalReport": "string",
+  "behaviorReport": "string",
+  "reportDate": "2019-08-24T14:15:22Z"
 }
 ```
 
@@ -53,7 +52,7 @@
 
 |Status|Meaning|Description|Schema|
 |---|---|---|---|
-|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|updated report|[PetDTO](#schemapetdto)|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|updated report|[ReportDTO](#schemareportdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Report not found|None|
 
 <h3 id="update-responseschema">Response Schema</h3>
@@ -98,16 +97,15 @@ This operation does not require authentication
 
 ```json
 {
+  "reportId": 0,
+  "ownerId": 0,
   "petId": 0,
-  "name": "string",
-  "breed": "string",
-  "weight": 0,
-  "age": 0,
-  "dateOfBirth": "2019-08-24T14:15:22Z",
-  "photo": "string",
-  "filePathPetPhoto": "string",
-  "description": "string",
-  "specialNeeds": "string"
+  "reportPhoto": "string",
+  "pathToFileReportPhoto": "string",
+  "feedingReport": "string",
+  "generalReport": "string",
+  "behaviorReport": "string",
+  "reportDate": "2019-08-24T14:15:22Z"
 }
 ```
 
@@ -115,7 +113,7 @@ This operation does not require authentication
 
 |Status|Meaning|Description|Schema|
 |---|---|---|---|
-|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|created report|[PetDTO](#schemapetdto)|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|created report|[ReportDTO](#schemareportdto)|
 |400|[Bad Request](https://tools.ietf.org/html/rfc7231#section-6.5.1)|Report exists|None|
 
 <h3 id="create-responseschema">Response Schema</h3>
@@ -144,16 +142,15 @@ This operation does not require authentication
 
 ```json
 {
+  "reportId": 0,
+  "ownerId": 0,
   "petId": 0,
-  "name": "string",
-  "breed": "string",
-  "weight": 0,
-  "age": 0,
-  "dateOfBirth": "2019-08-24T14:15:22Z",
-  "photo": "string",
-  "filePathPetPhoto": "string",
-  "description": "string",
-  "specialNeeds": "string"
+  "reportPhoto": "string",
+  "pathToFileReportPhoto": "string",
+  "feedingReport": "string",
+  "generalReport": "string",
+  "behaviorReport": "string",
+  "reportDate": "2019-08-24T14:15:22Z"
 }
 ```
 
@@ -161,7 +158,7 @@ This operation does not require authentication
 
 |Status|Meaning|Description|Schema|
 |---|---|---|---|
-|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|find report|[PetDTO](#schemapetdto)|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|find report|[ReportDTO](#schemareportdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Report not found|None|
 
 <h3 id="read-responseschema">Response Schema</h3>
@@ -190,16 +187,15 @@ This operation does not require authentication
 
 ```json
 {
+  "reportId": 0,
+  "ownerId": 0,
   "petId": 0,
-  "name": "string",
-  "breed": "string",
-  "weight": 0,
-  "age": 0,
-  "dateOfBirth": "2019-08-24T14:15:22Z",
-  "photo": "string",
-  "filePathPetPhoto": "string",
-  "description": "string",
-  "specialNeeds": "string"
+  "reportPhoto": "string",
+  "pathToFileReportPhoto": "string",
+  "feedingReport": "string",
+  "generalReport": "string",
+  "behaviorReport": "string",
+  "reportDate": "2019-08-24T14:15:22Z"
 }
 ```
 
@@ -207,7 +203,7 @@ This operation does not require authentication
 
 |Status|Meaning|Description|Schema|
 |---|---|---|---|
-|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|deleted report|[PetDTO](#schemapetdto)|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|deleted report|[ReportDTO](#schemareportdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Report not found|None|
 
 <h3 id="delete-responseschema">Response Schema</h3>
@@ -235,28 +231,45 @@ This operation does not require authentication
 > 200 Response
 
 ```json
-{
-  "petId": 0,
-  "name": "string",
-  "breed": "string",
-  "weight": 0,
-  "age": 0,
-  "dateOfBirth": "2019-08-24T14:15:22Z",
-  "photo": "string",
-  "filePathPetPhoto": "string",
-  "description": "string",
-  "specialNeeds": "string"
-}
+[
+  {
+    "reportId": 0,
+    "ownerId": 0,
+    "petId": 0,
+    "reportPhoto": "string",
+    "pathToFileReportPhoto": "string",
+    "feedingReport": "string",
+    "generalReport": "string",
+    "behaviorReport": "string",
+    "reportDate": "2019-08-24T14:15:22Z"
+  }
+]
 ```
 
 <h3 id="readallreportsbyowner-responses">Responses</h3>
 
 |Status|Meaning|Description|Schema|
 |---|---|---|---|
-|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|find all reports by owner|[PetDTO](#schemapetdto)|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|find all reports by owner|Inline|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Owner not found|None|
 
 <h3 id="readallreportsbyowner-responseschema">Response Schema</h3>
+
+Status Code **200**
+
+|Name|Type|Required|Restrictions|Description|
+|---|---|---|---|---|
+|*anonymous*|[[ReportDTO](#schemareportdto)]|false|none|none|
+|» Report|[ReportDTO](#schemareportdto)|false|none|none|
+|»» reportId|integer(int64)|false|none|none|
+|»» ownerId|integer(int64)|false|none|none|
+|»» petId|integer(int64)|false|none|none|
+|»» reportPhoto|string(byte)|false|none|none|
+|»» pathToFileReportPhoto|string|false|none|none|
+|»» feedingReport|string|false|none|none|
+|»» generalReport|string|false|none|none|
+|»» behaviorReport|string|false|none|none|
+|»» reportDate|string(date-time)|false|none|none|
 
 <aside class="success">
 This operation does not require authentication
@@ -277,28 +290,47 @@ This operation does not require authentication
 > 200 Response
 
 ```json
-{
-  "petId": 0,
-  "name": "string",
-  "breed": "string",
-  "weight": 0,
-  "age": 0,
-  "dateOfBirth": "2019-08-24T14:15:22Z",
-  "photo": "string",
-  "filePathPetPhoto": "string",
-  "description": "string",
-  "specialNeeds": "string"
-}
+[
+  {
+    "petId": 0,
+    "name": "string",
+    "breed": "string",
+    "weight": 0,
+    "age": 0,
+    "dateOfBirth": "2019-08-24T14:15:22Z",
+    "photo": "string",
+    "filePathPetPhoto": "string",
+    "description": "string",
+    "specialNeeds": "string"
+  }
+]
 ```
 
 <h3 id="readall-responses">Responses</h3>
 
 |Status|Meaning|Description|Schema|
 |---|---|---|---|
-|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|find all pets|[PetDTO](#schemapetdto)|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|find all pets|Inline|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Pets not found|None|
 
 <h3 id="readall-responseschema">Response Schema</h3>
+
+Status Code **200**
+
+|Name|Type|Required|Restrictions|Description|
+|---|---|---|---|---|
+|*anonymous*|[[PetDTO](#schemapetdto)]|false|none|none|
+|» Pet|[PetDTO](#schemapetdto)|false|none|none|
+|»» petId|integer(int64)|false|none|none|
+|»» name|string|false|none|none|
+|»» breed|string|false|none|none|
+|»» weight|number(float)|false|none|none|
+|»» age|integer(int32)|false|none|none|
+|»» dateOfBirth|string(date-time)|false|none|none|
+|»» photo|string(byte)|false|none|none|
+|»» filePathPetPhoto|string|false|none|none|
+|»» description|string|false|none|none|
+|»» specialNeeds|string|false|none|none|
 
 <aside class="success">
 This operation does not require authentication
@@ -643,16 +675,18 @@ This operation does not require authentication
 
 ```json
 {
-  "petId": 0,
-  "name": "string",
-  "breed": "string",
-  "weight": 0,
-  "age": 0,
-  "dateOfBirth": "2019-08-24T14:15:22Z",
-  "photo": "string",
-  "filePathPetPhoto": "string",
-  "description": "string",
-  "specialNeeds": "string"
+  "ownerId": 0,
+  "firstName": "string",
+  "lastName": "string",
+  "middleName": "string",
+  "contactDTO": {
+    "contactId": 0,
+    "phone": 0,
+    "email": "string",
+    "address": "string",
+    "comment": "string"
+  },
+  "status": "AWAITING_CONFIRMATION"
 }
 ```
 
@@ -660,7 +694,7 @@ This operation does not require authentication
 
 |Status|Meaning|Description|Schema|
 |---|---|---|---|
-|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|updated owner|[PetDTO](#schemapetdto)|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|updated owner|[OwnerDTO](#schemaownerdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|owner not found|None|
 
 <h3 id="update_2-responseschema">Response Schema</h3>
@@ -708,16 +742,18 @@ This operation does not require authentication
 
 ```json
 {
-  "petId": 0,
-  "name": "string",
-  "breed": "string",
-  "weight": 0,
-  "age": 0,
-  "dateOfBirth": "2019-08-24T14:15:22Z",
-  "photo": "string",
-  "filePathPetPhoto": "string",
-  "description": "string",
-  "specialNeeds": "string"
+  "ownerId": 0,
+  "firstName": "string",
+  "lastName": "string",
+  "middleName": "string",
+  "contactDTO": {
+    "contactId": 0,
+    "phone": 0,
+    "email": "string",
+    "address": "string",
+    "comment": "string"
+  },
+  "status": "AWAITING_CONFIRMATION"
 }
 ```
 
@@ -725,7 +761,7 @@ This operation does not require authentication
 
 |Status|Meaning|Description|Schema|
 |---|---|---|---|
-|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|created owner|[PetDTO](#schemapetdto)|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|created owner|[OwnerDTO](#schemaownerdto)|
 |400|[Bad Request](https://tools.ietf.org/html/rfc7231#section-6.5.1)|Owner exists|None|
 
 <h3 id="create_2-responseschema">Response Schema</h3>
@@ -766,16 +802,11 @@ This operation does not require authentication
 
 ```json
 {
-  "petId": 0,
-  "name": "string",
-  "breed": "string",
-  "weight": 0,
-  "age": 0,
-  "dateOfBirth": "2019-08-24T14:15:22Z",
-  "photo": "string",
-  "filePathPetPhoto": "string",
-  "description": "string",
-  "specialNeeds": "string"
+  "contactId": 0,
+  "phone": 0,
+  "email": "string",
+  "address": "string",
+  "comment": "string"
 }
 ```
 
@@ -783,7 +814,7 @@ This operation does not require authentication
 
 |Status|Meaning|Description|Schema|
 |---|---|---|---|
-|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|updated owner contact|[PetDTO](#schemapetdto)|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|updated owner contact|[ContactDTO](#schemacontactdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Owner contact not found|None|
 
 <h3 id="update_3-responseschema">Response Schema</h3>
@@ -824,16 +855,11 @@ This operation does not require authentication
 
 ```json
 {
-  "petId": 0,
-  "name": "string",
-  "breed": "string",
-  "weight": 0,
-  "age": 0,
-  "dateOfBirth": "2019-08-24T14:15:22Z",
-  "photo": "string",
-  "filePathPetPhoto": "string",
-  "description": "string",
-  "specialNeeds": "string"
+  "contactId": 0,
+  "phone": 0,
+  "email": "string",
+  "address": "string",
+  "comment": "string"
 }
 ```
 
@@ -841,7 +867,7 @@ This operation does not require authentication
 
 |Status|Meaning|Description|Schema|
 |---|---|---|---|
-|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|created contact for owner|[PetDTO](#schemapetdto)|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|created contact for owner|[ContactDTO](#schemacontactdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Owner not found|None|
 
 <h3 id="create_3-responseschema">Response Schema</h3>
@@ -870,16 +896,18 @@ This operation does not require authentication
 
 ```json
 {
-  "petId": 0,
-  "name": "string",
-  "breed": "string",
-  "weight": 0,
-  "age": 0,
-  "dateOfBirth": "2019-08-24T14:15:22Z",
-  "photo": "string",
-  "filePathPetPhoto": "string",
-  "description": "string",
-  "specialNeeds": "string"
+  "ownerId": 0,
+  "firstName": "string",
+  "lastName": "string",
+  "middleName": "string",
+  "contactDTO": {
+    "contactId": 0,
+    "phone": 0,
+    "email": "string",
+    "address": "string",
+    "comment": "string"
+  },
+  "status": "AWAITING_CONFIRMATION"
 }
 ```
 
@@ -887,7 +915,7 @@ This operation does not require authentication
 
 |Status|Meaning|Description|Schema|
 |---|---|---|---|
-|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|find owner|[PetDTO](#schemapetdto)|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|find owner|[OwnerDTO](#schemaownerdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|owner not found|None|
 
 <h3 id="read_2-responseschema">Response Schema</h3>
@@ -916,16 +944,18 @@ This operation does not require authentication
 
 ```json
 {
-  "petId": 0,
-  "name": "string",
-  "breed": "string",
-  "weight": 0,
-  "age": 0,
-  "dateOfBirth": "2019-08-24T14:15:22Z",
-  "photo": "string",
-  "filePathPetPhoto": "string",
-  "description": "string",
-  "specialNeeds": "string"
+  "ownerId": 0,
+  "firstName": "string",
+  "lastName": "string",
+  "middleName": "string",
+  "contactDTO": {
+    "contactId": 0,
+    "phone": 0,
+    "email": "string",
+    "address": "string",
+    "comment": "string"
+  },
+  "status": "AWAITING_CONFIRMATION"
 }
 ```
 
@@ -933,7 +963,7 @@ This operation does not require authentication
 
 |Status|Meaning|Description|Schema|
 |---|---|---|---|
-|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|deleted owner|[PetDTO](#schemapetdto)|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|deleted owner|[OwnerDTO](#schemaownerdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Owner not found|None|
 
 <h3 id="delete_2-responseschema">Response Schema</h3>
@@ -962,16 +992,11 @@ This operation does not require authentication
 
 ```json
 {
-  "petId": 0,
-  "name": "string",
-  "breed": "string",
-  "weight": 0,
-  "age": 0,
-  "dateOfBirth": "2019-08-24T14:15:22Z",
-  "photo": "string",
-  "filePathPetPhoto": "string",
-  "description": "string",
-  "specialNeeds": "string"
+  "contactId": 0,
+  "phone": 0,
+  "email": "string",
+  "address": "string",
+  "comment": "string"
 }
 ```
 
@@ -979,7 +1004,7 @@ This operation does not require authentication
 
 |Status|Meaning|Description|Schema|
 |---|---|---|---|
-|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|find owners contact|[PetDTO](#schemapetdto)|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|find owners contact|[ContactDTO](#schemacontactdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Owner contact not found|None|
 
 <h3 id="read_3-responseschema">Response Schema</h3>
@@ -1176,7 +1201,7 @@ This operation does not require authentication
 
 ```
 
-ReportDTO
+Report
 
 ### Properties
 
@@ -1215,7 +1240,7 @@ ReportDTO
 
 ```
 
-PetDTO
+Pet
 
 ### Properties
 
@@ -1250,7 +1275,7 @@ PetDTO
 
 ```
 
-ContactDTO
+Contact
 
 ### Properties
 
@@ -1287,7 +1312,7 @@ ContactDTO
 
 ```
 
-OwnerDTO
+Owner
 
 ### Properties
 
@@ -1380,4 +1405,3 @@ OwnerDTO
 |status|TRIAL_PERIOD|
 |status|FINISHED|
 |status|CLOSED|
-
