@@ -55,8 +55,6 @@
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|updated report|[ReportDTO](#schemareportdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Report not found|None|
 
-<h3 id="update-responseschema">Response Schema</h3>
-
 <aside class="success">
 This operation does not require authentication
 </aside>
@@ -116,8 +114,6 @@ This operation does not require authentication
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|created report|[ReportDTO](#schemareportdto)|
 |400|[Bad Request](https://tools.ietf.org/html/rfc7231#section-6.5.1)|Report exists|None|
 
-<h3 id="create-responseschema">Response Schema</h3>
-
 <aside class="success">
 This operation does not require authentication
 </aside>
@@ -161,7 +157,6 @@ This operation does not require authentication
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|find report|[ReportDTO](#schemareportdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Report not found|None|
 
-<h3 id="read-responseschema">Response Schema</h3>
 
 <aside class="success">
 This operation does not require authentication
@@ -205,8 +200,6 @@ This operation does not require authentication
 |---|---|---|---|
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|deleted report|[ReportDTO](#schemareportdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Report not found|None|
-
-<h3 id="delete-responseschema">Response Schema</h3>
 
 <aside class="success">
 This operation does not require authentication
@@ -252,8 +245,6 @@ This operation does not require authentication
 |---|---|---|---|
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|find all reports by owner|Inline|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Owner not found|None|
-
-<h3 id="readallreportsbyowner-responseschema">Response Schema</h3>
 
 Status Code **200**
 
@@ -312,8 +303,6 @@ This operation does not require authentication
 |---|---|---|---|
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|find all pets|Inline|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Pets not found|None|
-
-<h3 id="readall-responseschema">Response Schema</h3>
 
 Status Code **200**
 
@@ -393,8 +382,6 @@ This operation does not require authentication
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|updated pet|[PetDTO](#schemapetdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Pet not found|None|
 
-<h3 id="update_1-responseschema">Response Schema</h3>
-
 <aside class="success">
 This operation does not require authentication
 </aside>
@@ -456,8 +443,6 @@ This operation does not require authentication
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|created pets|[PetDTO](#schemapetdto)|
 |400|[Bad Request](https://tools.ietf.org/html/rfc7231#section-6.5.1)|Pet exists|None|
 
-<h3 id="create_1-responseschema">Response Schema</h3>
-
 <aside class="success">
 This operation does not require authentication
 </aside>
@@ -501,8 +486,6 @@ This operation does not require authentication
 |---|---|---|---|
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|found pet|[PetDTO](#schemapetdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Pet not found|None|
-
-<h3 id="read_1-responseschema">Response Schema</h3>
 
 <aside class="success">
 This operation does not require authentication
@@ -558,8 +541,6 @@ file: string
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Pets not found|None|
 |500|[Internal Server Error](https://tools.ietf.org/html/rfc7231#section-6.6.1)|error saving photo|None|
 
-<h3 id="uploadpetphoto-responseschema">Response Schema</h3>
-
 <aside class="success">
 This operation does not require authentication
 </aside>
@@ -603,8 +584,6 @@ This operation does not require authentication
 |---|---|---|---|
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|deleted pet|[PetDTO](#schemapetdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Pet not found|None|
-
-<h3 id="delete_1-responseschema">Response Schema</h3>
 
 <aside class="success">
 This operation does not require authentication
@@ -697,8 +676,6 @@ This operation does not require authentication
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|updated owner|[OwnerDTO](#schemaownerdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|owner not found|None|
 
-<h3 id="update_2-responseschema">Response Schema</h3>
-
 <aside class="success">
 This operation does not require authentication
 </aside>
@@ -764,8 +741,6 @@ This operation does not require authentication
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|created owner|[OwnerDTO](#schemaownerdto)|
 |400|[Bad Request](https://tools.ietf.org/html/rfc7231#section-6.5.1)|Owner exists|None|
 
-<h3 id="create_2-responseschema">Response Schema</h3>
-
 <aside class="success">
 This operation does not require authentication
 </aside>
@@ -816,8 +791,6 @@ This operation does not require authentication
 |---|---|---|---|
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|updated owner contact|[ContactDTO](#schemacontactdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Owner contact not found|None|
-
-<h3 id="update_3-responseschema">Response Schema</h3>
 
 <aside class="success">
 This operation does not require authentication
@@ -870,8 +843,6 @@ This operation does not require authentication
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|created contact for owner|[ContactDTO](#schemacontactdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Owner not found|None|
 
-<h3 id="create_3-responseschema">Response Schema</h3>
-
 <aside class="success">
 This operation does not require authentication
 </aside>
@@ -917,8 +888,6 @@ This operation does not require authentication
 |---|---|---|---|
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|find owner|[OwnerDTO](#schemaownerdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|owner not found|None|
-
-<h3 id="read_2-responseschema">Response Schema</h3>
 
 <aside class="success">
 This operation does not require authentication
@@ -966,8 +935,6 @@ This operation does not require authentication
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|deleted owner|[OwnerDTO](#schemaownerdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Owner not found|None|
 
-<h3 id="delete_2-responseschema">Response Schema</h3>
-
 <aside class="success">
 This operation does not require authentication
 </aside>
@@ -1007,8 +974,6 @@ This operation does not require authentication
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|find owners contact|[ContactDTO](#schemacontactdto)|
 |404|[Not Found](https://tools.ietf.org/html/rfc7231#section-6.5.4)|Owner contact not found|None|
 
-<h3 id="read_3-responseschema">Response Schema</h3>
-
 <aside class="success">
 This operation does not require authentication
 </aside>
@@ -1030,8 +995,6 @@ This operation does not require authentication
 |Status|Meaning|Description|Schema|
 |---|---|---|---|
 |200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|OK|Inline|
-
-<h3 id="readall_1-responseschema">Response Schema</h3>
 
 Status Code **200**
 
