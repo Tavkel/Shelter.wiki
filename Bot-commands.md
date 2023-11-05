@@ -2,10 +2,12 @@
 |command |result   	
 |---	 |---	
 |/start	|Отправляет приветственное сообщение пользователю	
+|/startFresh|Вернуться к выбору приюта
 
 ### Commands with arguments
 |command |result   	
 |---	 |---	
+|/submitReport|Отправить отчет. Аргументы: [general report] * [feeding report] * [behaviour report]. "*" - разделитель
 
 ### Callbacks (button actions)
 |command |result   	
